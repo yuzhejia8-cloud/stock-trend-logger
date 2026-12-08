@@ -215,3 +215,7 @@ Date,Ticker,Company Name,Open,High,Low,Close,Previous Close,Volume,% Change (Day
 01/12/2026,INTC,Intel,60.01,62.5,59.64,62.25,59.2,50.17m,5.15%,rebounded on lighter volume with moderate intraday volatility; short-term bias is bullish.,increase
 01/12/2026,SLV,iShares Silver Trust,39.33,39.65,38.83,38.95,38.8,19.69m,0.39%,rebounded on steady volume with moderate intraday volatility; short-term bias is neutral.,increase
 01/12/2026,WDC,Western Digital,333.24,333.33,317.44,327.34,321.63,2.83m,1.78%,rebounded on lighter volume with moderate intraday volatility; short-term bias is neutral.,increase
+07/12/2026,CRCL,Circle int,44.61,47.8,44.0,45.57,44.7,12.53m,1.95%,rebounded on steady volume with high intraday volatility; short-term bias is neutral.,increase
+07/12/2026,INTC,Intel,55.98,56.2,54.36,55.64,58.51,85.98m,-4.91%,sold off on lighter volume with moderate intraday volatility; short-term bias is bearish.,decrease
+07/12/2026,SLV,iShares Silver Trust,40.67,41.12,40.28,40.89,41.72,13.95m,-1.99%,sold off on lighter volume with moderate intraday volatility; short-term bias is neutral.,decrease
+07/12/2026,WDC,Western Digital,299.5,300.84,290.08,298.83,315.64,4.11m,-5.33%,sold off on lighter volume with moderate intraday volatility; short-term bias is bearish.,decrease
